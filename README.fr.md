@@ -6,7 +6,9 @@ Petite application macOS pour annoter une capture d'écran : on colle, on annote
 
 Créée par Nicolas Bourgeois, avec l'aide de Claude.
 
-Les outils, leurs réglages et les actions sur l'image sont dans une barre latérale en verre, à gauche ; l'image occupe le reste de la fenêtre. Sur macOS 26 et plus récent, c'est du Liquid Glass ; avant, des matériaux translucides.
+![screenshot](docs/screenshot1.png)
+
+Les outils, leurs réglages et les actions sur l'image sont dans une barre latérale, à gauche ; l'image occupe le reste de la fenêtre. Sur macOS 26 et plus récent, c'est du Liquid Glass ; avant, des matériaux translucides.
 
 ## Compiler
 

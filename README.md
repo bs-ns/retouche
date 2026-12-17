@@ -6,6 +6,8 @@ A small macOS app to annotate screenshots: paste, annotate, copy back.
 
 Created by Nicolas Bourgeois, with help from Claude.
 
+![screenshot](docs/screenshot1.png)
+
 Tools, tool settings and image actions sit in a glass sidebar on the left; the image fills the rest of the window. On macOS 26 and later this uses Liquid Glass, earlier versions get translucent materials.
 
 The interface is in French when the Mac's preferred language is French, and in English otherwise.
